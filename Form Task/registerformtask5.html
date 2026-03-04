@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTER FORM</title>
+</head>
+
+<body>
+<form method="post"  action="submit.php" style="background-color: beige;" >
+    <header>
+        <h1>REGISTER FORM</h1>
+    </header>
+        <fieldset>
+        <legend>Registration Form</legend>
+        
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname" name="fname" value="" placeholder="Enter your First Name"  required><br><br>
+
+        <label for="lname">Last Name:</label>
+        <input type="text" id="lname" name="lname" value="" placeholder="Enter your Last Name"required><br><br>
+
+        <label for="ece">Department: 
+        <input type="radio" id="ece" name="dept" value="ECE">ECE</label>
+        <label for="it">
+        <input type="radio"  id="it" name="dept" value="IT">IT</label>
+        <label for="cse">
+        <input type="radio" id="cse" name="dept" value="CSE">CSE</label>
+        <label for="mech">
+        <input type="radio" id="mech" name="dept" value="MECH">MECH</label>
+       
+ <br><br>
+        <label for="year">Year Of Studying:</label>
+        <select id="year" name="year">
+            <option value="" disabled>Enter Your Year of Studying</option>
+            <option value="1">First Year</option>
+            <option value="2">Second Year</option>
+            <option value="3">Third Year</option>
+            <option value="4">Fourth Year</option>
+        </select>
+        <br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" value="" placeholder="Enter your Date Of Birth" required><br><br>
+
+        <label for="email">Email: </label>
+        <input type="email" id="email" name="email" value="" placeholder="Enter your Email" required><br><br>
+
+        <label for="ph">Phone Number:</label>
+        <input type="number" id="ph" name="ph" value="" placeholder="Enter your phone number" required><br><br>
+
+        <label for="reg">Register Number:</label>
+        <input type="number" id="reg" name="reg" value="" placeholder="Enter your Register Number" required><br><br>
+
+        <label for="pwd">Password:</label>
+        <input type="password" id="pwd" name="pwd" value="" placeholder="Enter your password" autocomplete="off" required><br><br>
+ 
+        <label for="test">Test
+        <input type="checkbox" id="test" name="test" value="" >Completed</label>
+
+        <label for="not">
+        <input type="checkbox" id="not" name="test" value="">Or Not<br><br></label>
+         
+
+        <label for="address">Address:</label>
+        <textarea  id="address" name="address" placeholder="Enter Your address" required></textarea><br><br>
+        
+        <label for="file"></label>
+        <input type="file" id="file" required><br><br>
+
+         </fieldset>
+
+        <button type="submit">
+            <img src="submitbutton.jpg" width="50" height="50">SUBMIT
+        </button>
+        <button type="reset">
+            <img src="reset.jpg" width="50" height="50">RESET
+        </button>
+    </form>
+    
+</body>
+</html>

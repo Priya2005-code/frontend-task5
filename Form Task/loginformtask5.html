@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+</head>
+<body>
+    <header>
+        <h1 style="color: blue;">LOGIN FORM</h1>
+    </header>
+    <form method="post" action="submit.php" >
+     
+     <label for="name">NAME:</label>
+     <input type="text" id="name" name="name" value="" required placeholder="Enter Your Name" ><br><br>
+     
+     <label for="pwd">PASSWORD:</label>
+     <input type="password" id="pwd" name="name"value="" placeholder="Enter Your Password" required autocomplete="off"><br><br>
+     
+     <label for="email">EMAIL:</label>
+     <input type="email" id="email" name="email" value="" placeholder="Enter Your Email"><br><br>
+     
+     <label for="regno">REGISTER NUMBER:</label>
+     <input type="number" id="regno" name="regno" value="" placeholder="Enter Your Register Number" required><br><br>
+     
+     <label>INTERSETED SUBJECTS:</label>
+     <input type="checkbox" id="physics" name="subjects" value="">
+     <label for="physics">Physics</label>
+     <input type="checkbox" id="chemistry" name="subjects" value="">
+     <label for="chemistry">Chemistry</label>
+     <input type="checkbox" id="maths" name="subjects" value="">
+     <label for="maths">Maths</label>
+     <input type="checkbox" id="biology" name="subjects" value="">
+     <label for="biology">Biology</label><br><br>
+
+     <label>SELECTED COURSE</label>
+     <input type="radio" id="engineering" name="course" value="">
+     <label for="engineering">Engineering</label>
+     <input type="radio" id="artsandscience" name="course" value="">
+     <label for="artsandscience">Arts And Science</label>
+     <input type="radio" id="medicine" name="course" value="">
+     <label for="medicine">Medicine</label>
+     <br><br>
+    
+     <input type="submit" value="submit">
+    
+    </form>
+</body>
+</html>
